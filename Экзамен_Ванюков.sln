@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tarif", "Экзамен_Ванюков\Tarif.csproj", "{7556D7D3-C43F-473C-B7A0-65292088C080}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BillingTest", "BillingTest\BillingTest.csproj", "{366CBFB7-1D5A-47A5-971F-3A7A8C2E7271}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7556D7D3-C43F-473C-B7A0-65292088C080}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7556D7D3-C43F-473C-B7A0-65292088C080}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7556D7D3-C43F-473C-B7A0-65292088C080}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7556D7D3-C43F-473C-B7A0-65292088C080}.Release|Any CPU.Build.0 = Release|Any CPU
+		{366CBFB7-1D5A-47A5-971F-3A7A8C2E7271}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{366CBFB7-1D5A-47A5-971F-3A7A8C2E7271}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{366CBFB7-1D5A-47A5-971F-3A7A8C2E7271}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{366CBFB7-1D5A-47A5-971F-3A7A8C2E7271}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0479E224-10AD-4AF2-87D1-7BBC4A6D35EB}
+	EndGlobalSection
+EndGlobal
